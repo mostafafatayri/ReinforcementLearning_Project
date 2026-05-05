@@ -1,0 +1,11 @@
+/home/user/Dev Projects/RL Project/rl-starter-files-RGB-main/scripts/train.py --algo ppo_pseudo_count --env SimplifiedAntMaze-d10-v0 --frames 1000000 --seed 3 --folder-name results_continuous_20260502_065109 --entropy-coef 0.0005 --lr 0.0001 --procs 4 --save-interval 0 --no-wandb --ir-coef 0.005 --bins 15
+
+Namespace(gpu=0, algo='ppo_pseudo_count', env='SimplifiedAntMaze-d10-v0', folder_name='results_continuous_20260502_065109', model=None, seed=3, log_interval=1, save_interval=0, procs=4, frames=1000000, epochs=4, batch_size=256, frames_per_proc=None, discount=0.99, lr=0.0001, gae_lambda=0.95, entropy_coef=0.0005, value_loss_coef=0.5, max_grad_norm=0.5, optim_eps=1e-08, optim_alpha=0.99, clip_eps=0.2, recurrence=1, text=False, ir_coef=0.005, bins=15, num_skills=10, disc_lr=0.0003, singleton_env='False', RGB='False', pretraining='False', pretrained_model_name=None, folder_name_pretrained_model=None, save_heatmaps='False', k=16, no_wandb=True, mem=False)
+
+Device: cpu
+
+Environments loaded
+
+Training status loaded
+
+Observations preprocessor loaded

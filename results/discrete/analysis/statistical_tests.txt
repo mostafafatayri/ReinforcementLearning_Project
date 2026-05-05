@@ -1,0 +1,51 @@
+STATISTICAL COMPARISON RESULTS
+================================================================================
+
+Environment: maze
+Comparison: count_based vs epsilon_greedy
+  t-statistic: 0.927
+  p-value: 0.3810
+  Cohen's d: -0.656
+  Significant: False
+--------------------------------------------------------------------------------
+
+Environment: maze
+Comparison: icm vs epsilon_greedy
+  t-statistic: -0.406
+  p-value: 0.6957
+  Cohen's d: 0.287
+  Significant: False
+--------------------------------------------------------------------------------
+
+Environment: maze
+Comparison: icm vs count_based
+  t-statistic: -1.395
+  p-value: 0.2006
+  Cohen's d: 0.986
+  Significant: False
+--------------------------------------------------------------------------------
+
+Environment: cartpole
+Comparison: count_based vs epsilon_greedy
+  t-statistic: -2.098
+  p-value: 0.0691
+  Cohen's d: 1.484
+  Significant: False
+--------------------------------------------------------------------------------
+
+Environment: cartpole
+Comparison: icm vs epsilon_greedy
+  t-statistic: -4.562
+  p-value: 0.0018
+  Cohen's d: 3.226
+  Significant: True
+--------------------------------------------------------------------------------
+
+Environment: cartpole
+Comparison: icm vs count_based
+  t-statistic: -0.988
+  p-value: 0.3522
+  Cohen's d: 0.698
+  Significant: False
+--------------------------------------------------------------------------------
+

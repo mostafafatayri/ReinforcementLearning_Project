@@ -1,0 +1,16 @@
+category,environment,method,mean_return,std_return,max_return,min_return,n_seeds,success_rate,successes
+Bin_Ablation,PointMaze-d10-v0-ppo,Pseudo-Count,-99.66666666666667,0.4714045207910317,-99.0,-100.0,3,0.3333333333333333,1
+Hash_Ablation,PointMaze-d10-v0-ppo,Pseudo-Count,-88.24603174603175,3.1487638898084493,-85.16666666666667,-92.57142857142857,3,1.0,3
+MiniGrid_Discrete,MiniGrid-DoorKey-8x8-v0-ppo,PPO,0.3850390613079071,0.0,0.3850390613079071,0.3850390613079071,1,1.0,1
+PointMaze_Main,PointMaze-d10-v0-ppo,ICM,-94.14,7.213764620501558,-84.2,-100.0,5,0.4,2
+PointMaze_Main,PointMaze-d10-v0-ppo,PPO,-97.03333333333333,5.933333333333331,-85.16666666666667,-100.0,5,0.2,1
+PointMaze_Main,PointMaze-d10-v0-ppo,Pseudo-Count,-92.94761904761904,6.253496074351324,-85.16666666666667,-100.0,5,0.6,3
+PointMaze_Main,PointMaze-d15-v0-ppo,ICM,-143.85,12.3,-119.25,-150.0,5,0.2,1
+PointMaze_Main,PointMaze-d15-v0-ppo,PPO,-139.45,21.1,-97.25,-150.0,5,0.2,1
+PointMaze_Main,PointMaze-d15-v0-ppo,Pseudo-Count,-150.0,0.0,-150.0,-150.0,5,0.0,0
+PointMaze_Main,PointMaze-d20-v0-ppo,ICM,-200.0,0.0,-200.0,-200.0,5,0.0,0
+PointMaze_Main,PointMaze-d20-v0-ppo,PPO,-200.0,0.0,-200.0,-200.0,5,0.0,0
+PointMaze_Main,PointMaze-d20-v0-ppo,Pseudo-Count,-200.0,0.0,-200.0,-200.0,5,0.0,0
+PointMaze_Main,PointMaze-d5-v0-ppo,ICM,-39.37472283813747,17.213897006665736,-5.146341463414634,-50.0,5,0.6,3
+PointMaze_Main,PointMaze-d5-v0-ppo,PPO,-48.32727272727273,2.048664148509566,-45.81818181818182,-50.0,5,0.4,2
+PointMaze_Main,PointMaze-d5-v0-ppo,Pseudo-Count,-44.15395271395271,4.357869838436825,-36.86666666666667,-50.0,5,0.8,4

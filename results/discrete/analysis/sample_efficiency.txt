@@ -1,0 +1,17 @@
+SAMPLE EFFICIENCY REPORT
+Episodes to First Success
+================================================================================
+
+============================================================
+MAZE
+============================================================
+epsilon_greedy      : 0 ± 0 episodes
+count_based         : 0 ± 0 episodes
+icm                 : 0 ± 0 episodes
+
+============================================================
+CARTPOLE
+============================================================
+epsilon_greedy      : Never reached goal
+count_based         : 143 ± 67 episodes
+icm                 : 109 ± 16 episodes
